@@ -1,0 +1,67 @@
+name: Feature Request
+description: Suggest an improvement or new feature for FUTMinna Campus Transit.
+title: "[FEATURE]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting an improvement.
+        Please explain how this feature could benefit campus transportation.
+
+  - type: input
+    id: summary
+    attributes:
+      label: Feature Summary
+      description: Give your proposed feature a short title.
+      placeholder: Add estimated shuttle arrival times.
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Need
+      description: What problem would this feature solve?
+      placeholder: Students often wait without knowing when a shuttle will arrive.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe how you think the feature should work.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Project Component
+      description: Which part of the project would this affect?
+      options:
+        - Mobile Client
+        - API Backend
+        - Shuttle Tracking
+        - Route Management
+        - Notifications
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Have you considered other ways to solve this problem?
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Information
+      description: Add mockups, examples, or any other useful details.
+    validations:
+      required: false
