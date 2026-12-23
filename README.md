@@ -1,60 +1,45 @@
-# Lab 2: Open-Source Business Models & Community Governance
+# FUTMinna Campus Transit
 
-**Course:** FUTM SWE311 · Open Source Software  
-**Due:** Sunday 27 December 2026  
-**Marks:** 100
+An open-source campus shuttle tracking platform designed to improve transportation across Nigerian universities.
 
-## Overview
+## Project Overview
 
-#### Core Concepts
+FUTMinna Campus Transit aims to provide students and university staff with a convenient way to track campus shuttle vehicles, view routes and stops, and receive transport service updates.
 
-Sustainable open-source ecosystems balance public collaboration with viable economic strategies and clear community standards:
+The project is designed around an open-source API and a mobile client.
 
-- Open-Core Model: Core platform functionality is released as open-source, while enterprise capabilities (SSO, audit logs, high-availability clustering) are licensed commercially.
-- Dual Licensing: Software is distributed under a strong copyleft license (e.g., AGPLv3) for open communities, alongside a commercial license for enterprises unwilling to open their derivative code.
-- SaaS / Managed Hosting & Support: Monetizing cloud infrastructure, SLA-backed enterprise support, training, and custom integrations around free software (e.g., Red Hat, Supabase).
-- Governance Standardization: Healthy OSS projects define contributor expectations explicitly through README.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, and SECURITY.md.
+## Planned Features
 
-#### Lab Exercise 2.1: Designing an OSS Project Governance & Business Blueprint
+- Live shuttle location tracking.
+- Campus shuttle routes and designated stops.
+- Estimated arrival times.
+- Transport service announcements.
+- Driver and transport operator support.
+- Administrative management of routes and vehicles.
 
-Objective: Structure a community-ready repository and formulate a sustainable monetization model tailored to the Nigerian software market.
+## Project Goals
 
-1. Repository Initialization: Create a public Git repository named futminna-campus-transit-oss (an open-source campus shuttle tracking API and mobile client).
-2. Governance Documentation: Draft and commit CONTRIBUTING.md (specifying branch naming, Conventional Commits, and PR criteria), CODE_OF_CONDUCT.md (adapted from Contributor Covenant v2.1), and YAML issue templates (.github/ISSUE_TEMPLATE/bug_report.yml and feature_request.yml).
-3. Economic & Sustainability Plan: Author BUSINESS_MODEL.md evaluating two monetization strategies (e.g., Open-Core vs. Managed SaaS) for deploying the transit platform across Nigerian universities, addressing IP protection and community trust.
+- Improve campus transportation accessibility.
+- Reduce uncertainty and waiting times at shuttle stops.
+- Encourage open-source collaboration among students and developers.
+- Provide a platform that can be adapted by other Nigerian universities.
 
-> **Lab Deliverable 2.1: Submit the public Git repository URL containing all governance files, structured YAML issue templates, and the completed BUSINESS_MODEL.md.**
+## Technology
 
-## Exercises
+The project will use an API backend and a mobile client. Specific technologies will be selected as development progresses.
 
-### Exercise 2: Lab tasks (100 marks)
+## Community and Contributions
 
-#### Core Concepts
+Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting changes.
 
-Sustainable open-source ecosystems balance public collaboration with viable economic strategies and clear community standards:
+All contributors are expected to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
 
-- Open-Core Model: Core platform functionality is released as open-source, while enterprise capabilities (SSO, audit logs, high-availability clustering) are licensed commercially.
-- Dual Licensing: Software is distributed under a strong copyleft license (e.g., AGPLv3) for open communities, alongside a commercial license for enterprises unwilling to open their derivative code.
-- SaaS / Managed Hosting & Support: Monetizing cloud infrastructure, SLA-backed enterprise support, training, and custom integrations around free software (e.g., Red Hat, Supabase).
-- Governance Standardization: Healthy OSS projects define contributor expectations explicitly through README.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, and SECURITY.md.
+For security concerns, see [SECURITY.md](SECURITY.md).
 
-#### Lab Exercise 2.1: Designing an OSS Project Governance & Business Blueprint
+## Business and Sustainability
 
-Objective: Structure a community-ready repository and formulate a sustainable monetization model tailored to the Nigerian software market.
+Read [BUSINESS_MODEL.md](BUSINESS_MODEL.md) to understand the proposed sustainability and monetization strategy.
 
-1. Repository Initialization: Create a public Git repository named futminna-campus-transit-oss (an open-source campus shuttle tracking API and mobile client).
-2. Governance Documentation: Draft and commit CONTRIBUTING.md (specifying branch naming, Conventional Commits, and PR criteria), CODE_OF_CONDUCT.md (adapted from Contributor Covenant v2.1), and YAML issue templates (.github/ISSUE_TEMPLATE/bug_report.yml and feature_request.yml).
-3. Economic & Sustainability Plan: Author BUSINESS_MODEL.md evaluating two monetization strategies (e.g., Open-Core vs. Managed SaaS) for deploying the transit platform across Nigerian universities, addressing IP protection and community trust.
+## License
 
-> **Lab Deliverable 2.1: Submit the public Git repository URL containing all governance files, structured YAML issue templates, and the completed BUSINESS_MODEL.md.**
-
-## How to submit
-
-1. Put each exercise in its own folder or package (for example `exercise_1_1/`).
-2. Commit and push your work to the `main` branch. The build check runs on every push.
-3. Add any written answers (reflections, explanations) to `ANSWERS.md` in this repository.
-4. Open the lab in SWENG LAB and click **Submit for marking**. Your code is marked against these exercises.
-
----
-
-*SWENG LAB · Software Engineering Laboratory*
+This project is intended to use an open-source license. The final license will be specified in the repository's LICENSE file.
